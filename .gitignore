@@ -1,0 +1,65 @@
+﻿# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+.atom/
+.buildlog/
+.history
+.svn/
+migrate.log
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+/.idea/
+
+# VS Code (local editor settings)
+.vscode/
+
+# Environment / secrets
+.env
+*.env
+**/.env
+**/.env.*
+
+# Gradle
+.gradle/
+.gradle
+
+# Android SDK path (machine-specific)
+local.properties
+/local.properties
+**/local.properties
+
+# Build outputs
+/build/
+build/
+**/build/
+captures/
+captures
+.externalNativeBuild/
+.externalNativeBuild
+.cxx/
+.cxx
+.kotlin/
+
+# Signing & keys (never commit)
+*.jks
+*.keystore
+**/*.jks
+**/*.keystore
+keystore.properties
+signing.properties
+key.properties
+**/key.properties
+google-services.json
+
+# Package artifacts
+*.apk
+*.aab
+*.ap_

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.mydose" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/surface_dim</item>
+        <item name="android:navigationBarColor">@color/surface_dim</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
